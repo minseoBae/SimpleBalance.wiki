@@ -11,8 +11,8 @@
 
 ## 💡 Useful Links
 
-- 📂 [GitHub Repository](https://github.com/KMBBJ/KMBBJ_BACKEND)
-- 🐞 [Issues](https://github.com/KMBBJ/KMBBJ_BACKEND/issues)
+- 📂 [GitHub Repository](https://github.com/minseoBae/SimpleBalance)
+- 🐞 [Issues](https://github.com/minseoBae/SimpleBalance/issues)
 - 🗂️ [Project](https://github.com/users/minseoBae/projects/2/views/1)
 - 🔀 [Pull Requests](https://github.com/minseoBae/SimpleBalance/pulls)
 - 🦥 [branch 생성관리](https://github.com/minseoBae/SimpleBalance/wiki/%F0%9F%A6%A5-branch-%EC%83%9D%EC%84%B1-%EA%B4%80%EB%A6%AC%EB%B2%95-%F0%9F%A6%A5)
